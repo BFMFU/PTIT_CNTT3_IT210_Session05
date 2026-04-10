@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="~{layout/main-layout}">
+
+<body>
+
+<div layout:fragment="content">
+
+    <h2>Đặt món nhanh</h2>
+
+    <form th:action="@{/bai5/order}" method="post">
+
+        <input type="hidden" name="id" th:value="${dish.id}" />
+
+        <p>
+            Tên món:
+            <span th:text="${dish.name}">Phở bò đặc biệt</span>
+        </p>
+
+        <p>
+            Giá:
+            <span th:text="${dish.price}">50000</span>
+        </p>
+
+        <p>
+            Số lượng:
+            <input type="number" name="quantity" value="1" />
+        </p>
+
+        <button type="submit">Đặt món</button>
+
+    </form>
+
+</div>
+</body>
+</html>

@@ -1,4 +1,4 @@
-package com.restaurant.bai4.model.entity;
+package com.restaurant.bai5.model.entity;
 
 public class Dish {
 	private Long id;

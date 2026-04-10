@@ -1,4 +1,4 @@
-package com.restaurant.bai4.config;
+package com.restaurant.bai5.config;
 
 import nz.net.ultraq.thymeleaf.layoutdialect.LayoutDialect;
 import org.springframework.context.annotation.Bean;

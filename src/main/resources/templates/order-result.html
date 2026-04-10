@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="~{layout/main-layout}">
+
+<body>
+
+<div layout:fragment="content">
+
+    <h2>Kết quả đặt món</h2>
+
+    <p>Tên món: <span th:text="${dish.name}">Phở bò</span></p>
+    <p>Số lượng: <span th:text="${quantity}">2</span></p>
+    <p>Tổng tiền: <span th:text="${total}">100000</span></p>
+
+</div>
+
+</body>
+</html>
