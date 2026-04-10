@@ -1,4 +1,4 @@
-package app.product.session06.config;
+package com.restaurant.bai2.config;
 
 import org.jspecify.annotations.Nullable;
 import org.springframework.web.servlet.support.AbstractAnnotationConfigDispatcherServletInitializer;
