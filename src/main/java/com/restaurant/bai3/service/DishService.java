@@ -1,6 +1,6 @@
-package com.restaurant.bai2.service;
+package com.restaurant.bai3.service;
 
-import com.restaurant.bai2.model.entity.Dish;
+import com.restaurant.bai3.model.entity.Dish;
 import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;

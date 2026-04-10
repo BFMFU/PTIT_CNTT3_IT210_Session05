@@ -13,6 +13,8 @@
     Hiện tại nhà hàng đang cập nhật thực đơn, vui lòng quay lại sau
 </p>
 
+<p style="color:red" th:if="${errorMessage}" th:text="${errorMessage}"></p>
+
 <!-- Trường hợp có dữ liệu -->
 <table border="1" th:unless="${dishes == null or #lists.isEmpty(dishes)}">
     <tr>
@@ -20,6 +22,7 @@
         <th>Tên món</th>
         <th>Giá</th>
         <th>Trạng thái</th>
+        <th>Hành động</th>
     </tr>
 
     <tr th:each="dish : ${dishes}">
@@ -33,6 +36,9 @@
         <td th:unless="${dish.available}"
             th:text="'Hết hàng'"
             style="color:red;">
+        </td>
+        <td>
+            <a th:href="@{|/bai3/edit/${dish.id}|}">Chỉnh sửa</a>
         </td>
     </tr>
 </table>
