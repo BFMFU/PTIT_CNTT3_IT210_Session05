@@ -1,7 +1,7 @@
-package com.restaurant.bai3.controller;
+package com.restaurant.bai4.controller;
 
-import com.restaurant.bai3.model.entity.Dish;
-import com.restaurant.bai3.service.AdminDishService;
+import com.restaurant.bai4.model.entity.Dish;
+import com.restaurant.bai4.service.AdminDishService;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;

@@ -1,4 +1,4 @@
-package com.restaurant.bai3.config;
+package com.restaurant.bai4.config;
 
 import org.jspecify.annotations.Nullable;
 import org.springframework.web.servlet.support.AbstractAnnotationConfigDispatcherServletInitializer;

@@ -1,5 +1,6 @@
-package com.restaurant.bai3.config;
+package com.restaurant.bai4.config;
 
+import nz.net.ultraq.thymeleaf.layoutdialect.LayoutDialect;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.servlet.config.annotation.EnableWebMvc;
@@ -29,7 +30,7 @@ public class WebConfig {
 	public SpringTemplateEngine templateEngine() {
 		SpringTemplateEngine engine = new SpringTemplateEngine();
 		engine.setTemplateResolver(templateResolver());
-
+		engine.addDialect(new LayoutDialect());
 		return engine;
 	}
 

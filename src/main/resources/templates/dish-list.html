@@ -1,47 +1,27 @@
 <!DOCTYPE html>
-<html xmlns:th="http://www.thymeleaf.org">
-<head>
-    <meta charset="UTF-8">
-    <title>Danh sách thực đơn</title>
-</head>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="~{layout/main-layout}">
+
 <body>
 
-<h2>Danh sách món ăn</h2>
+<div layout:fragment="content">
 
-<!-- Trường hợp danh sách rỗng -->
-<p th:if="${dishes == null or #lists.isEmpty(dishes)}">
-    Hiện tại nhà hàng đang cập nhật thực đơn, vui lòng quay lại sau
-</p>
+    <h2>Danh sách món ăn</h2>
 
-<p style="color:red" th:if="${errorMessage}" th:text="${errorMessage}"></p>
+    <table border="1">
+        <tr>
+            <th>Tên</th>
+            <th>Giá</th>
+        </tr>
 
-<!-- Trường hợp có dữ liệu -->
-<table border="1" th:unless="${dishes == null or #lists.isEmpty(dishes)}">
-    <tr>
-        <th>ID</th>
-        <th>Tên món</th>
-        <th>Giá</th>
-        <th>Trạng thái</th>
-        <th>Hành động</th>
-    </tr>
+        <tr th:each="dish : ${dishes}">
+            <td th:text="${dish.name}"></td>
+            <td th:text="${dish.price}"></td>
+        </tr>
+    </table>
 
-    <tr th:each="dish : ${dishes}">
-        <td th:text="${dish.id}"></td>
-        <td th:text="${dish.name}"></td>
-        <td th:text="${dish.price}"></td>
-
-        <!-- Xử lý trạng thái -->
-        <td th:if="${dish.available}" th:text="'Còn hàng'"></td>
-
-        <td th:unless="${dish.available}"
-            th:text="'Hết hàng'"
-            style="color:red;">
-        </td>
-        <td>
-            <a th:href="@{|/bai3/edit/${dish.id}|}">Chỉnh sửa</a>
-        </td>
-    </tr>
-</table>
+</div>
 
 </body>
 </html>
